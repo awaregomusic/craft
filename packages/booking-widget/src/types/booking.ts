@@ -127,6 +127,13 @@ export type BookingWidgetLabels = {
   resetButton: string;
 };
 
+export type BookingAdapter = {
+  fetchAvailability: () => Promise<Reserva[]>;
+  submitBooking: (params: AgendarParams) => Promise<{ cancel_token?: string } | null>;
+  sendConfirmation?: (payload: BookingConfirmationPayload) => void;
+  buildCalendarInvite?: (params: CalendarInviteParams) => { ics: string; filename: string };
+};
+
 export const DEFAULT_LABELS: BookingWidgetLabels = {
   weekDays: ['Mo', 'Tu', 'We', 'Th', 'Fr', 'Sa', 'Su'],
   selectDayPrompt: 'Select a day to see available times',

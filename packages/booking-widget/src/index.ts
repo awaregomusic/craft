@@ -4,6 +4,7 @@ export type { BookingWidgetProps } from './components/BookingWidget';
 export { DEFAULT_LABELS } from './types/booking';
 export type {
   BookingWidgetLabels,
+  BookingAdapter,
   PaymentRenderProps,
   FormConfig,
   AvailabilityConfig,
@@ -15,6 +16,9 @@ export type {
   Slot,
   WidgetStep,
 } from './types/booking';
+
+export { createCalendarInviteBuilder } from './utils/calendar';
+export type { CalendarInviteConfig } from './utils/calendar';
 
 export { useAvailability } from './hooks/use-availability';
 export { useBookingSubmit } from './hooks/use-booking-submit';
