@@ -44,7 +44,7 @@ export function FormStep({ diaSeleccionado, slotSeleccionado, onBack, onNext, la
       animate={{ opacity: 1, y: 0 }}
       exit={{ opacity: 0, y: -20 }}
       transition={{ duration: 0.3, ease: [0.16, 1, 0.3, 1] }}
-      className="flex flex-col lg:grid lg:grid-cols-[1fr_280px] min-h-[500px]"
+      className="flex flex-col min-h-[500px] lg:h-full lg:grid lg:grid-cols-[1fr_280px] lg:grid-rows-[1fr]"
     >
       <div className="p-6 lg:p-8 border-b lg:border-b-0 lg:border-r border-border">
         <button
