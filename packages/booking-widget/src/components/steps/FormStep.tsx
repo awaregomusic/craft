@@ -132,7 +132,7 @@ export function FormStep({ diaSeleccionado, slotSeleccionado, onBack, onNext, la
             </svg>
             <div>
               <p className="font-sans text-xs text-muted-foreground">{labels.summaryDateLabel}</p>
-              <p className="font-sans text-sm font-semibold text-foreground capitalize">
+              <p className="font-sans text-sm font-semibold text-foreground first-letter:uppercase">
                 {diaSeleccionado ? format(diaSeleccionado, "EEEE d 'de' MMMM", { locale: es }) : '—'}
               </p>
             </div>

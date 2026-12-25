@@ -28,7 +28,7 @@ export function SuccessStep({ diaSeleccionado, slotSeleccionado, calendarInvite,
       <h3 className="mb-2 font-sans text-2xl font-bold text-foreground">{labels.successTitle}</h3>
       <p className="mb-1 font-sans text-muted-foreground">
         {labels.successMessagePre}{' '}
-        <strong className="text-foreground capitalize">
+        <strong className="text-foreground">
           {diaSeleccionado ? format(diaSeleccionado, "EEEE d 'de' MMMM", { locale: es }) : ''}
         </strong>{' '}
         {labels.successMessageMid} <strong className="text-foreground">{slotSeleccionado}</strong>.

@@ -106,7 +106,7 @@ export function CalendarStep({
             className="flex flex-col h-full"
           >
             <div className="mb-4 flex min-h-8 items-center justify-between gap-2">
-              <p className="font-sans text-sm font-semibold capitalize text-foreground">
+              <p className="font-sans text-sm font-semibold first-letter:uppercase text-foreground">
                 {format(diaSeleccionado, "EEEE d 'de' MMMM", { locale: es })}
               </p>
               <span className="flex items-center gap-1 rounded-md bg-primary/10 px-2 py-0.5 font-sans text-xs font-medium text-primary shrink-0">
